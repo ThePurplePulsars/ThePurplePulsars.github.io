@@ -1,6 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "4.1.0",
-  "apkUrl": "https://siriusplayer.vercel.app/Sirius v4.1.0.apk",
-  "changelog": "🚀 Sirius v4.1.0\n\n- New: Local caching Mechanism\n- Fix: Updated Banner Section\n- Improvements: Updated sync and file sort logic"
+  "versionCode": 10,
+  "versionName": "5.0.0",
+  "apkUrl": "https://siriusplayer.vercel.app/Sirius v5.0.0.apk",
+  "sha256": "252408635903feaf13ce647873cb5121c6bd17ff104578072f50987332bd5e79",
+  "fileSize": 93298307,
+  "changelog": "🚀 Sirius v5.0.0\n\n- New: Hybrid OCI/Native stream mode toggle in Settings (Phone & TV)\n- New: LibVLC Dolby/DTS/TrueHD playback & redesigned UI/auth cards\n- New: HTTPS QR pairing & profile gate\n- Fix: Track label formatting, episode cards & TV D-pad focus"
 }
