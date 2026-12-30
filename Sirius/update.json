@@ -1,8 +1,20 @@
 {
-  "versionCode": 10,
-  "versionName": "5.0.0",
-  "apkUrl": "https://siriusplayer.vercel.app/Sirius v5.0.0.apk",
-  "sha256": "252408635903feaf13ce647873cb5121c6bd17ff104578072f50987332bd5e79",
-  "fileSize": 93298307,
-  "changelog": "🚀 Sirius v5.0.0\n\n- New: Hybrid OCI/Native stream mode toggle in Settings (Phone & TV)\n- New: LibVLC Dolby/DTS/TrueHD playback & redesigned UI/auth cards\n- New: HTTPS QR pairing & profile gate\n- Fix: Track label formatting, episode cards & TV D-pad focus"
+  "versionCode": 11,
+  "versionName": "5.1.0",
+  "apkUrl": "https://siriusplayer.vercel.app/Sirius v5.1.0.apk",
+  "sha256": "20ed62b9dd4f16e586f95e0de9fcaa7377d1c328909dca0dcb056d4e3614e7bb",
+  "fileSize": 93314682,
+  "apks": {
+    "arm64-v8a": {
+      "apkUrl": "https://siriusplayer.vercel.app/Sirius v5.1.0.apk",
+      "sha256": "20ed62b9dd4f16e586f95e0de9fcaa7377d1c328909dca0dcb056d4e3614e7bb",
+      "fileSize": 93314682
+    },
+    "armeabi-v7a": {
+      "apkUrl": "https://siriusplayer.vercel.app/Sirius v5.1.0-armeabi-v7a.apk",
+      "sha256": "c7d5df9c309445924601b3ec5d44083dd937650ec80ac49946fc62557cda227b",
+      "fileSize": 73380991
+    }
+  },
+  "changelog": "Sirius v5.1.0\n\n- Improved seek/cache responsiveness in Native mode (1.5s buffer, 16 MB ahead window)\n- Added 2 GB hard TDLib cache limit\n- Fixed black video with audio after locking/unlocking the screen\n- Stopped cancelling TDLib downloads on brief in-app pauses"
 }
